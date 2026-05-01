@@ -1,0 +1,30 @@
+2026-04-21 18:32:04 - POST Data: Array
+(
+    [id_transaksi] => 
+    [bulan_terpilih] => []
+    [tanggal] => 2026-04-21
+    [jenis_transaksi] => pemasukan
+    [id_akun] => 7
+    [id_siswa] => 
+    [tahun_spp] => 2026
+    [id_rab] => 
+    [keterangan] => 
+    [debit] => 50000
+    [kredit] => 0
+)
+
+2026-04-21 18:32:39 - POST Data: Array
+(
+    [id_transaksi] => 
+    [bulan_terpilih] => []
+    [tanggal] => 2026-04-22
+    [jenis_transaksi] => pemasukan
+    [id_akun] => 7
+    [id_siswa] => 
+    [tahun_spp] => 2026
+    [id_rab] => 
+    [keterangan] => 
+    [debit] => 50000
+    [kredit] => 0
+)
+

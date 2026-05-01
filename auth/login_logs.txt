@@ -1,0 +1,6 @@
+2026-04-29 13:29:30 - Gagal login - Username tidak terdaftar: adityatm70@gmail.com - IP: 127.0.0.1
+2026-04-29 13:29:41 - Gagal login - Username tidak terdaftar: 1111 - IP: 127.0.0.1
+2026-04-29 13:34:45 - Gagal login - Username tidak terdaftar: adityatm70@gmail.com - IP: 127.0.0.1
+2026-04-29 13:34:57 - Gagal login - Username tidak terdaftar: adityatm70@gmail.com - IP: 127.0.0.1
+2026-04-29 13:35:07 - Gagal login - Username tidak terdaftar: adityatm70@gmail.com - IP: 127.0.0.1
+2026-04-29 13:35:07 - PERINGATAN: Terlalu banyak percobaan login dari IP: 127.0.0.1 - Username: adityatm70@gmail.com
